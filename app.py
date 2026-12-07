@@ -192,15 +192,33 @@ def label(m, lat, lon, text, color=INK, size=12, weight=600, dx=0, dy=0):
     )).add_to(m)
 
 
+def grey_line_style(feature):
+    return {"color": "#b8b8be", "weight": 2.5, "opacity": .8}
+
+
+def study_line_style(feature):
+    if feature["properties"]["line"] == "Ginza":
+        color = GINZA
+    else:
+        color = MARU
+    return {"color": color, "weight": 5, "opacity": .95}
+
+
 def network_map():
     m = base_map((35.6905, 139.7560), 13, tiles=False)
-    others = {"type": "FeatureCollection", "features": [f for f in LINES["features"] if not f["properties"]["focus"]]}
-    focus = {"type": "FeatureCollection", "features": [f for f in LINES["features"] if f["properties"]["focus"]]}
-    folium.GeoJson(others, style_function=lambda f: {"color": "#b8b8be", "weight": 2.5, "opacity": .8},
+    other_lines = []
+    focus_lines = []
+    for f in LINES["features"]:
+        if f["properties"]["focus"]:
+            focus_lines.append(f)
+        else:
+            other_lines.append(f)
+    others = {"type": "FeatureCollection", "features": other_lines}
+    focus = {"type": "FeatureCollection", "features": focus_lines}
+    folium.GeoJson(others, style_function=grey_line_style,
                    tooltip=folium.GeoJsonTooltip(["line", "operator"], aliases=["Line", "Operator"])).add_to(m)
-    folium.GeoJson(focus, style_function=lambda f: {
-        "color": GINZA if f["properties"]["line"] == "Ginza" else MARU, "weight": 5, "opacity": .95},
-        tooltip=folium.GeoJsonTooltip(["line", "operator"], aliases=["Line", "Operator"])).add_to(m)
+    folium.GeoJson(focus, style_function=study_line_style,
+                   tooltip=folium.GeoJsonTooltip(["line", "operator"], aliases=["Line", "Operator"])).add_to(m)
     for f in STATIONS["features"]:
         lon, lat = f["geometry"]["coordinates"]
         p = f["properties"]
@@ -295,8 +313,14 @@ clicked = st_folium(network_map(), height=520, use_container_width=True, key="ne
 pt = (clicked or {}).get("last_object_clicked")
 if pt and pt != st.session_state.get("last_click"):
     st.session_state["last_click"] = pt
-    near = min(STUDY, key=lambda k: meters((pt["lat"], pt["lng"]), STUDY[k]))
-    if meters((pt["lat"], pt["lng"]), STUDY[near]) < 150:
+    near = None
+    near_dist = None
+    for name in STUDY:
+        d = meters((pt["lat"], pt["lng"]), STUDY[name])
+        if near_dist is None or d < near_dist:
+            near = name
+            near_dist = d
+    if near_dist < 150:
         st.session_state["picked"] = near
 html('<div class="spacer-s"></div>')
 html('<p class="maptitle">Open the dot</p><p class="mapsub">Click a circled station on the map, or choose one here, '
