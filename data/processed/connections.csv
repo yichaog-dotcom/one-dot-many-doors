@@ -1,0 +1,15 @@
+station,from,to,means,step_free,where,source
+Suehirocho,Exit 1,Platform 1 gate,stairs,no,SE corner,Tokyo Metro 3D station map (May 2025)
+Suehirocho,Exit 2,Platform 1 gate,stairs + escalator + elevator,yes,NE corner,Tokyo Metro accessibility page (elevator: Platform 1 gate to Exit 2; escalator: Exit 2)
+Suehirocho,Platform 1 gate,Platform 1,level walk,yes,east side,Tokyo Metro 3D station map (May 2025)
+Suehirocho,Exit 3,Platform 2 gate,stairs,no,SW corner,Tokyo Metro 3D station map (May 2025)
+Suehirocho,Exit 4,Platform 2 gate,stairs,no,NW corner,Tokyo Metro 3D station map (May 2025)
+Suehirocho,Elevator-only entrance,Platform 2 gate,elevator,yes,west side between Exits 3 and 4,Tokyo Metro accessibility page (elevator: Platform 2 gate to elevator-only entrance); 3D station map
+Suehirocho,Platform 2 gate,Platform 2,level walk,yes,west side,Tokyo Metro 3D station map (May 2025)
+Suehirocho,Platform 1,Platform 2,none inside the fare gates,no,,Tokyo Metro 3D station map (no passage between platform gates)
+Akasaka-mitsuke,Platform 1,Platform 2,walk across the island platform,yes,B1F,Tokyo Metro 3D station map (Nov 2025)
+Akasaka-mitsuke,Platform 3,Platform 4,walk across the island platform,yes,B2F,Tokyo Metro 3D station map (Nov 2025)
+Akasaka-mitsuke,Platforms 1-2 (B1F),Platforms 3-4 (B2F),stairs,no,along the platforms,Tokyo Metro 3D station map (Nov 2025)
+Akasaka-mitsuke,Platforms 1-2 (B1F),Platforms 3-4 (B2F),escalator + elevator,yes,Shibuya/Ogikubo end only,Tokyo Metro accessibility page
+Akasaka-mitsuke,Platforms 1-2 (B1F),Akasaka-mitsuke gate,escalator + elevator,yes,Shibuya/Ogikubo end,Tokyo Metro accessibility page
+Akasaka-mitsuke,Platforms 3-4 (B2F),Sanno-shita gate (B3F),elevator,yes,Asakusa/Ikebukuro end,Tokyo Metro accessibility page

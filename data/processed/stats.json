@@ -1,0 +1,74 @@
+{
+  "n02_subway_station_points": 330,
+  "n02_tokyo_metro_points": 181,
+  "n02_toei_points": 149,
+  "n02_multi_line_station_names": 36,
+  "n02_line_pairs_on_identical_coordinate": 5,
+  "n02_identical_examples": [
+    {
+      "station": "小竹向原",
+      "lines": [
+        "13号線副都心線",
+        "8号線有楽町線"
+      ]
+    },
+    {
+      "station": "千川",
+      "lines": [
+        "13号線副都心線",
+        "8号線有楽町線"
+      ]
+    },
+    {
+      "station": "要町",
+      "lines": [
+        "13号線副都心線",
+        "8号線有楽町線"
+      ]
+    },
+    {
+      "station": "赤坂見附",
+      "lines": [
+        "3号線銀座線",
+        "4号線丸ノ内線"
+      ]
+    },
+    {
+      "station": "中野坂上",
+      "lines": [
+        "4号線丸ノ内線",
+        "4号線丸ノ内線分岐線"
+      ]
+    }
+  ],
+  "akasaka_mitsuke_ginza_vs_marunouchi_m": 0.0,
+  "suehirocho_exit1_to_exit3_m": 36.2,
+  "suehirocho_exit1_to_exit2_m": 59.7,
+  "suehirocho_max_exit_distance_from_n02_point_m": 45.1,
+  "toei_gtfs_feed_version": "20261120",
+  "toei_gtfs_stops": 149,
+  "toei_gtfs_location_types": {
+    "0": 149
+  },
+  "toei_gtfs_filled_columns": {
+    "parent_station": 0,
+    "wheelchair_boarding": 0,
+    "level_id": 0,
+    "platform_code": 0
+  },
+  "toei_gtfs_files": [
+    "agency.txt",
+    "calendar.txt",
+    "calendar_dates.txt",
+    "fare_attributes.txt",
+    "fare_rules.txt",
+    "feed_info.txt",
+    "routes.txt",
+    "stop_times.txt",
+    "stops.txt",
+    "translations.txt",
+    "trips.txt"
+  ],
+  "toei_gtfs_has_levels_txt": false,
+  "toei_gtfs_has_pathways_txt": false
+}

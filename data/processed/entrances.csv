@@ -1,0 +1,11 @@
+station,entrance,lat,lon,corner,side_of_main_street,gate,platforms_reached,direction_reached,step_free,step_free_note,coord_source,connection_source
+Suehirocho,1,35.702678,139.771852,SE,East of Chuo-dori,Platform 1 gate,1,Ginza Line to Shibuya (via Kanda and Ginza),no,Stairs only,OSM node 2265570034,Tokyo Metro 3D station map (as of May 2025)
+Suehirocho,2,35.7032019,139.7719949,NE,East of Chuo-dori,Platform 1 gate,1,Ginza Line to Shibuya (via Kanda and Ginza),yes,Elevator and escalator between Platform 1 gate and Exit 2,OSM node 600364670,Tokyo Metro 3D station map (May 2025); Tokyo Metro accessibility page
+Suehirocho,3,35.702755,139.771463,SW,West of Chuo-dori,Platform 2 gate,2,Ginza Line to Asakusa (via Ueno),no,Stairs only,OSM node 2192153366,Tokyo Metro 3D station map (as of May 2025)
+Suehirocho,4,35.703207,139.771632,NW,West of Chuo-dori,Platform 2 gate,2,Ginza Line to Asakusa (via Ueno),no,Stairs only,OSM node 600364671,Tokyo Metro 3D station map (as of May 2025)
+Akasaka-mitsuke,10,35.6770759,139.7368723,,Inside BelleVie Akasaka (Sotobori-dori),Akasaka-mitsuke gate,1;2;3;4,All four platforms,yes,Elevator to street 7:00 to last train,OSM node 2477520483,Tokyo Metro 3D station map (Nov 2025); Tokyo Metro accessibility page
+Akasaka-mitsuke,A,35.6777335,139.7364044,,Akasaka-mitsuke underpass,Akasaka-mitsuke gate,1;2;3;4,All four platforms,yes,Elevator 6:00 to 22:00,OSM node 2477518146,Tokyo Metro exit data (exit.json); accessibility page
+Akasaka-mitsuke,B,35.6780736,139.7360207,,Akasaka-mitsuke underpass,Akasaka-mitsuke gate,1;2;3;4,All four platforms,yes,Elevator 6:00 to 22:00,OSM node 2477509837,Tokyo Metro exit data (exit.json); accessibility page
+Akasaka-mitsuke,C,35.678381,139.735714,,Akasaka-mitsuke underpass,Akasaka-mitsuke gate,1;2;3;4,All four platforms,yes,Elevator (time-limited exit),OSM node 2477514687,Tokyo Metro exit data (exit.json)
+Akasaka-mitsuke,D,35.6785528,139.7360808,,Akasaka-mitsuke underpass,Akasaka-mitsuke gate,1;2;3;4,All four platforms,yes,Elevator 6:00 to 22:00,OSM node 2477508220,Tokyo Metro exit data (exit.json); accessibility page
+Akasaka-mitsuke,11,35.676006,139.7380551,,Sanno-shita side (Prudential Tower),Sanno-shita gate,1;2;3;4,All four platforms,no,Escalator to Exit 11; step-free route uses the separate elevator-only entrance,OSM node 2477524162,Tokyo Metro accessibility page

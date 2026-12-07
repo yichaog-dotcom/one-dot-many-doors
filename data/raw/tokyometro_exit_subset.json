@@ -1,0 +1,13 @@
+{"_source": "Tokyo Metro, https://www.tokyometro.jp/station/exit.json (the file that feeds each station page's exit guide), retrieved 2026-12-06. Only the two study stations are kept. Note: the operator files Nagatacho exits 1-9b under the key 'akasaka-mitsuke' because the two stations form one complex.",
+"records": [
+{"station_base_name":"suehirocho","exit_no":"1","elevator":"0","close":"0","usage_limit":"0","update":"202302","facilities_ja":"秋葉原駅（JR線） / 秋葉原駅（つくばエクスプレス線） / 秋葉原UDX / 神田明神 ほか"},
+{"station_base_name":"suehirocho","exit_no":"2","elevator":"0","close":"0","usage_limit":"0","update":"","facilities_ja":"御徒町駅（JR線） / 仲御徒町駅（日比谷線） / 湯島駅（千代田線） ほか"},
+{"station_base_name":"suehirocho","exit_no":"3","elevator":"0","close":"0","usage_limit":"0","update":"","facilities_ja":"秋葉原駅（JR線） / 秋葉原UDX / タクシーのりば ほか"},
+{"station_base_name":"suehirocho","exit_no":"4","elevator":"0","close":"0","usage_limit":"0","update":"","facilities_ja":"御徒町駅（JR線） / 仲御徒町駅（日比谷線） / 湯島駅（千代田線） ほか"},
+{"station_base_name":"akasaka-mitsuke","exit_no":"10","elevator":"0","close":"0","usage_limit":"0","update":"","facilities_ja":"外堀通り / みすじ通り / 日枝神社 / 赤坂サカス / 赤坂一ツ木通り"},
+{"station_base_name":"akasaka-mitsuke","exit_no":"11","elevator":"0","close":"0","usage_limit":"0","update":"","facilities_ja":"プルデンシャルタワー"},
+{"station_base_name":"akasaka-mitsuke","exit_no":"A","elevator":"1","close":"0","usage_limit":"1","update":"","facilities_ja":"赤坂見附交番"},
+{"station_base_name":"akasaka-mitsuke","exit_no":"B","elevator":"1","close":"0","usage_limit":"1","update":"","facilities_ja":"元赤坂方面"},
+{"station_base_name":"akasaka-mitsuke","exit_no":"C","elevator":"1","close":"0","usage_limit":"1","update":"","facilities_ja":"赤坂公共駐車場"},
+{"station_base_name":"akasaka-mitsuke","exit_no":"D","elevator":"1","close":"0","usage_limit":"1","update":"","facilities_ja":"弁慶橋"}
+]}

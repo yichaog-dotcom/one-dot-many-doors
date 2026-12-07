@@ -1,0 +1,7 @@
+station,platform,line,direction,next_stop,level,shares_island_with,gate_access,source
+Suehirocho,1,Ginza,Shibuya (via Kanda and Ginza),Kanda (G13),B1F,none (side platform),Platform 1 gate only: Exits 1 and 2,Tokyo Metro 3D station map (May 2025); improvement-works notice (Aug 2026) names Platform 1 as Ginza and Shibuya direction
+Suehirocho,2,Ginza,Asakusa (via Ueno),Ueno-hirokoji (G15),B1F,none (side platform),Platform 2 gate only: Exits 3 and 4 and an elevator-only entrance,Tokyo Metro 3D station map (May 2025); Tokyo Metro accessibility page
+Akasaka-mitsuke,1,Ginza,Shibuya,Aoyama-itchome (G04),B1F (upper),2,Akasaka-mitsuke gate at the Shibuya/Ogikubo end,Tokyo Metro 3D station map (Nov 2025)
+Akasaka-mitsuke,2,Marunouchi,Ogikubo (via Shinjuku),Yotsuya (M12),B1F (upper),1,Akasaka-mitsuke gate at the Shibuya/Ogikubo end,Tokyo Metro 3D station map (Nov 2025)
+Akasaka-mitsuke,3,Ginza,Asakusa (via Ginza),Tameike-sanno (G06),B2F (lower),4,Sanno-shita gate (B3F) at the Asakusa/Ikebukuro end; Akasaka-mitsuke gate via upper level,Tokyo Metro 3D station map (Nov 2025)
+Akasaka-mitsuke,4,Marunouchi,Ikebukuro (via Tokyo),Kokkai-gijidomae (M14),B2F (lower),3,Sanno-shita gate (B3F) at the Asakusa/Ikebukuro end; Akasaka-mitsuke gate via upper level,Tokyo Metro 3D station map (Nov 2025)
